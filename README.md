@@ -10,6 +10,9 @@ There are three ways to use it:
 - `open-diagram-rs`, a Rust library.
 - `open-diagram-rs-mcp`, an MCP server that lets AI apps such as Claude, Codex or Cursor draw and check diagrams.
 
+## External Connections
+[![Open Diagram Rs MCP server](https://mcprush.com/badge/open-diagram-rs-mcp/card.svg)](https://mcprush.com/to/open-diagram-rs-mcp?ref=badge)
+
 ## Install
 
 ```bash
