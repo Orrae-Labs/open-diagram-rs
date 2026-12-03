@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.6.3
 
-These ship in the version that matches open-diagram's next release.
+This release comes before open-diagram has a 0.6.3. It has every open-diagram change up to 3d281382eeae250069fdd19e6b72546cc2d95834, which is everything open-diagram 0.6.2 has, plus the fixes made after it. If open-diagram's own 0.6.3 adds more, those changes ship in a later version here.
 
 - A quoted Mermaid label or line label can hold `;` and `%%`. `a["a;b"] --> b` and `a -->|"x; y"| b` used to be cut at the separator and reported as unreadable. Outside quotes, `;` still separates statements and `%%` still starts a comment. Ported from open-diagram e99256ae9bfce8def8df11ed361cbe861b5ad2e8.
 - The GitHub Action example in `docs/cli.md` kept `states.json` inside the folder its `*.json` pattern reads, so the run stopped with `unknown key(s)`. The example now keeps it outside, and the page says every name in a states file must be in each diagram. Ported from open-diagram 3d281382eeae250069fdd19e6b72546cc2d95834, as are the next three entries.
@@ -10,6 +10,7 @@ These ship in the version that matches open-diagram's next release.
 - `docs/json.md` and the agent skill describe `legend` and `theme.link_labels`.
 - The comparison table has corrected entries for Mermaid, D2 and archify.
 - The skills carry `license: MIT`. Ported from open-diagram d40f02f65fd0bca697efbfa6ed660f279d8b5087.
+- The README links the server's MCP listing.
 
 ## 0.6.2
 
