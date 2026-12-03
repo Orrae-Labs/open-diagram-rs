@@ -4,7 +4,7 @@ A Rust library that draws architecture diagrams and checks their layout. You bui
 
 ```toml
 [dependencies]
-open-diagram-rs = "0.6.2"
+open-diagram-rs = "0.6.3"
 ```
 
 `from_spec` reads JSON and `from_mermaid` reads Mermaid, and each returns a `Diagram`. `Diagram::render` returns the SVG and the list of problems. `Diagram::save` writes the SVG, plus a PNG when Chrome, Chromium or Edge is installed.
