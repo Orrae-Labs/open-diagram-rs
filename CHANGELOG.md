@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `serde_json` is now at least 1.0.157. Earlier versions can overflow the stack when parsing untrusted JSON (RUSTSEC-2026-0650), and have two smaller advisories (RUSTSEC-2026-0649, RUSTSEC-2026-0659). The command and the MCP server parse JSON from files and from agents.
+- `rmcp` is 3.12.1 and `which` is 8.0.7.
+
 ## 0.6.3
 
 This release comes before open-diagram has a 0.6.3. It has every open-diagram change up to 3d281382eeae250069fdd19e6b72546cc2d95834, which is everything open-diagram 0.6.2 has, plus the fixes made after it. If open-diagram's own 0.6.3 adds more, those changes ship in a later version here.
