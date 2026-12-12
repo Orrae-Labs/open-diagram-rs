@@ -1,5 +1,7 @@
 # open-diagram-rs
 
+> **This project has moved.** The Rust code, with its full history, now lives in [lukendeasy/open-diagram](https://github.com/lukendeasy/open-diagram) under [`rust/`](https://github.com/lukendeasy/open-diagram/tree/main/rust), beside the Python package. New work happens there. The crates there are named `open-diagram`, `open-diagram-cli` and `open-diagram-mcp`, and the commands are `open-diagram` and `open-diagram-mcp`. Versions up to 0.6.3 were published from this repository as `open-diagram-rs`, `open-diagram-rs-cli` and `open-diagram-rs-mcp`.
+
 open-diagram-rs draws architecture diagrams and checks their layout. You describe boxes, lines and groups in JSON, in a Mermaid flowchart, or in Rust. It measures every label with the bundled Inter font, places everything, and names each layout problem it finds: two boxes that overlap, a line that runs through a box, text below 10 px. It writes an SVG and, when Chrome or a Chromium-based browser is installed, a PNG.
 
 ![A systems map for an invented video platform, drawn with open-diagram-rs](docs/images/systems_map.png)
